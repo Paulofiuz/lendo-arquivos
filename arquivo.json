@@ -1,0 +1,8 @@
+{
+    "db":{
+        "host": "localhost",
+        "port": 5558,
+        "user": "usuario",
+        "pass": "12345"
+    }
+}
